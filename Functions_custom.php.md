@@ -1,0 +1,1 @@
+Gastmo utilizza il [file _functions.php_](https://github.com/matmattia/MatCMS/wiki/Functions.php) per alcune funzionalità interne, ma, per lasciare la possibilità di creare funzioni personalizzate per il proprio sito o estendere alcune funzionalità di Gastmo, è possibile creare o modificare il file _functions_custom.php_.
