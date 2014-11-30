@@ -12,26 +12,26 @@ L'array da restituire deve essere formato dalle voci del menù che, a loro volta
 * "children": eventuale array che contiene le voci per formare un sotto-menù.
 In questo esempio viene inserito un link a Google dopo le voci dei contenuti e una serie di link utili relativi ai GAS dopo la voce che porta alla pagina degli ordini:
 `/**
- * Restituisce le voci di menù aggiuntive
- * @param string $pos posizione
- * @return array
- */
-function getMoreMenu($pos) {
-	$menu = array();
-	switch (is_string($pos) ? $pos : null) {
-		case 'after_contents':
-			$menu = array(
-				array('url' => 'http://www.google.it/', 'title' => 'Google')
-			);
-		break;
-		case 'after_order':
-			$menu = array(
-				array('url' => '#', 'title' => 'Link utili', 'children' => array(
-					array('url' => 'http://www.retegas.org/', 'title' => 'Rete GAS'),
-					array('url' => 'http://www.aequos.eu/', 'title' => 'Aequos')
-				))
-			);
-		break;
-	}
-	return $menu;
-}`
+` * Restituisce le voci di menù aggiuntive
+` * @param string $pos posizione
+` * @return array
+` */
+`function getMoreMenu($pos) {
+`	$menu = array();
+`	switch (is_string($pos) ? $pos : null) {
+`		case 'after_contents':
+`			$menu = array(
+`				array('url' => 'http://www.google.it/', 'title' => 'Google')
+`			);
+`		break;
+`		case 'after_order':
+`			$menu = array(
+`				array('url' => '#', 'title' => 'Link utili', 'children' => array(
+`					array('url' => 'http://www.retegas.org/', 'title' => 'Rete GAS'),
+`					array('url' => 'http://www.aequos.eu/', 'title' => 'Aequos')
+`				))
+`			);
+`		break;
+`	}
+`	return $menu;
+`}`
