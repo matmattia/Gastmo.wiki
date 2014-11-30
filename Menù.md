@@ -11,7 +11,7 @@ L'array da restituire deve essere formato dalle voci del menù che, a loro volta
 * "title": testo della voce del menù;
 * "children": eventuale array che contiene le voci per formare un sotto-menù.
 In questo esempio viene inserito un link a Google dopo le voci dei contenuti e una serie di link utili relativi ai GAS dopo la voce che porta alla pagina degli ordini:
-`	/**
+	/**
 	 * Restituisce le voci di menù aggiuntive
 	 * @param string $pos posizione
 	 * @return array
@@ -34,4 +34,4 @@ In questo esempio viene inserito un link a Google dopo le voci dei contenuti e u
 			break;
 		}
 		return $menu;
-	}`
+	}
