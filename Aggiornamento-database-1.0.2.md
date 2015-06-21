@@ -1,0 +1,1 @@
+Per la versione 1.0.2 di Gastmo non c'è nessuna query da eseguire sul database.
