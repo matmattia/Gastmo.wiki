@@ -1,4 +1,4 @@
-Query da eseguire per l'aggiornamento del database di Gastmo alla versione 1.0.3.
+Query da eseguire per l'aggiornamento del database di Gastmo alla versione 1.0.4.
 
 ```sql
 CREATE TABLE IF NOT EXISTS `carts_extras` (
