@@ -9,4 +9,6 @@ CREATE TABLE IF NOT EXISTS `products_votes` (
 	`vote_descr` TEXT NULL,
 	PRIMARY KEY (`order`, `product`)
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8;
+
+ALTER TABLE `carts` ADD `waste` FLOAT NULL AFTER `actual_qty`;
 ```
