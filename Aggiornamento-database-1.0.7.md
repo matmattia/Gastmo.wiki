@@ -1,4 +1,4 @@
-Query da eseguire per l'aggiornamento del database di Gastmo alla versione 1.0.6.
+Query da eseguire per l'aggiornamento del database di Gastmo alla versione 1.0.7.
 
 ```sql
 ALTER TABLE `products` CHANGE `vat` `vat` DECIMAL(4,2) NOT NULL;
