@@ -7,4 +7,5 @@ CREATE TABLE `orders_totals` (
 	`total` DOUBLE NOT NULL DEFAULT 0
 );
 ALTER TABLE `orders_totals` ADD PRIMARY KEY (`order`, `user`);
+ALTER TABLE `orders` ADD `shipping_cost` DOUBLE NOT NULL DEFAULT '0' AFTER `user_group`;
 ```
